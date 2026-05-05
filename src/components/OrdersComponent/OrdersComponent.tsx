@@ -25,7 +25,7 @@ function OrdersComponent() {
           {
             orders.map((order) => {
               return (
-                <div key={order.id} className="p-5 border border-gray-400 rounded-md overflow-hidden shadow-md grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+                <div key={order.id} className="mb-10 p-5 border border-gray-400 rounded-md overflow-hidden shadow-md grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
                   <div>
                     <p>name: {order.user.name}</p>
                     <p>Email: {order.user.email}</p>
